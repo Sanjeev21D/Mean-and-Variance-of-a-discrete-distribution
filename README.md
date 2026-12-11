@@ -14,23 +14,11 @@ Python and Visual components tool
 
 The expectation or the mean of a discrete random variable is a weighted average of all possible values of the random variable. The weights are the probabilities associated with the corresponding values. It is calculated as,
 
-$$
-E(X) = \mu = \sum_i x_i p_i, \quad i = 1, 2, \dots, n
-$$
-
-$$
-E(X) = x_1 p_1 + x_2 p_2 + \dots + x_n p_n
-$$
+![Mean Formulas](images/theory_mean.png)
 
 The variance of a random variable shows the variability or the scatterings of the random variables. It shows the distance of a random variable from its mean. It is calculated as
 
-$$
-\sigma_x^2 = \text{Var}(X) = \sum_i (x_i - \mu)^2 p(x_i) = E(X - \mu)^2 \quad \text{or,} \quad \text{Var}(X) = E(X^2) - [E(X)]^2
-$$
-
-$$
-E(X^2) = \sum_i x_i^2 p(x_i), \quad \text{and} \quad [E(X)]^2 = \left[\sum_i x_i p(x_i)\right]^2 = \mu^2
-$$
+![Variance Formulas](images/theory_variance.png)
 
 ## Procedure
 
@@ -38,27 +26,21 @@ $$
 2. Find the probability distribution from frequency distribution.
 3. Calculate mean using
 
-   ```math
-   E(X) = \mu = \sum_i x_i p_i, \quad i = 1, 2, \dots, n
-   ```
+   ![Mean Formula](images/proc_mean.png)
 
 4. Find
 
-   ```math
-   E(X^2) = \sum_i x_i^2 p(x_i)
-   ```
+   ![Second Moment Formula](images/proc_ex2.png)
 
 5. Calculate variance using
 
-   ```math
-   \text{Var}(X) = E(X^2) - [E(X)]^2
-   ```
+   ![Variance Formula](images/proc_var.png)
 
 ## Program
 
-**Name:** 
+**Name:** Sanjeev D
 
-**Register Number:** 
+**Register Number:** 212223040185
 
 ```python
 import numpy as np
@@ -87,7 +69,7 @@ print("The Standard deviation of arrival from feeder is %.3F "%SD)
 
 ## Output
 
-![Output](output.png)
+![Output](images/output.png)
 
 ## Results
 
