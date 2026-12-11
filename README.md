@@ -94,7 +94,7 @@ The Variance of arrival from feeder is 4.190
 The Standard deviation of arrival from feeder is 2.047
 ```
 
-<!-- Paste output screenshot here if needed -->
+![Output](output.png)
 
 ## Results
 
