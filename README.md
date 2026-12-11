@@ -38,21 +38,21 @@ $$
 2. Find the probability distribution from frequency distribution.
 3. Calculate mean using
 
-   $$
+   ```math
    E(X) = \mu = \sum_i x_i p_i, \quad i = 1, 2, \dots, n
-   $$
+   ```
 
 4. Find
 
-   $$
+   ```math
    E(X^2) = \sum_i x_i^2 p(x_i)
-   $$
+   ```
 
 5. Calculate variance using
 
-   $$
+   ```math
    \text{Var}(X) = E(X^2) - [E(X)]^2
-   $$
+   ```
 
 ## Program
 
