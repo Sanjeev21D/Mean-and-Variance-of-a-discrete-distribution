@@ -87,13 +87,6 @@ print("The Standard deviation of arrival from feeder is %.3F "%SD)
 
 ## Output
 
-```text
-5 0 1 5 2 3 7 5 3 5 5 7 7 2 3 3 5 3 6 1
-The Mean arrival rate is 3.900
-The Variance of arrival from feeder is 4.190
-The Standard deviation of arrival from feeder is 2.047
-```
-
 ![Output](output.png)
 
 ## Results
